@@ -230,3 +230,5 @@ data/
 # 맥, 주피터 자동 생성 파일
 .DS_Store
 .ipynb_checkpoints/
+anaconda_projects/
+!oof/*.csv
