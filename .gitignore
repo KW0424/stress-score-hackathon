@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# 대회 데이터 (재배포 금지)
+data/
+*.csv
+!submissions/*.csv
+
+# 맥, 주피터 자동 생성 파일
+.DS_Store
+.ipynb_checkpoints/
